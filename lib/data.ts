@@ -70,17 +70,6 @@ export const projects: Project[] = [
     imageUrl: "/images/demo_african_object_recognition2.png",
   },
   {
-    title: "African Text-to-Speech",
-    description:
-      "Built a multilingual TTS pipeline for African languages: curated phoneme/tokenization, trained/fine-tuned neural TTS models, and evaluated naturalness/intelligibility.",
-    tags: ["NLP", "Speech Synthesis", "Python", "Deep Learning"],
-    category: ["nlp", "resulam"],
-    repoUrl: "https://github.com/tchamna/african-text-to-speech",
-    demoUrl:
-      "https://african-text-to-speech-v2-dacth3aedpeyfwbb.canadacentral-01.azurewebsites.net/",
-    imageUrl: "/images/demo_africanvoice.png",
-  },
-  {
     title: "NuFi Conjugator",
     description:
       "Full-stack web app for searching and generating NuFi verb conjugations across multiple tenses, with automatic translations, downloadable Word output, and integrated linguistic reference content based on a published grammar resource.",
@@ -129,16 +118,6 @@ export const projects: Project[] = [
     repoUrl: null,
     demoUrl: "https://huggingface.co/spaces/tchamna/nufi-asr",
     imageUrl: "/images/demo_nufi_asr.png",
-  },
-  {
-    title: "Financial Trading ETL",
-    description:
-      "Built a production-ready ETL for market data: ingestion, validation, feature generation (lags/indicators), partitioned storage, and monitoring.",
-    tags: ["Data Engineering", "ETL", "Time Series", "Python"],
-    category: [],
-    repoUrl: "https://github.com/tchamna/financial-trading-etl-pipeline",
-    demoUrl: null,
-    imageUrl: "/images/demo_etl_pipeline.png",
   },
   {
     title: "Organ Donor Analytics Dashboard",
